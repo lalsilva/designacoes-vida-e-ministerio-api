@@ -1,0 +1,35 @@
+# .aiexclude — designacoes-vida-e-ministerio-api
+
+# Variáveis de ambiente e segredos (mantém .env.example visível para referência de schema)
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.crt
+*.secret
+secrets/
+
+# Dumps e volumes locais de banco de dados (PostgreSQL / Docker)
+*.dump
+*.bak
+*.sql.gz
+pgdata/
+postgres-data/
+docker-data/
+
+# Artefatos de build, dependências, lockfiles e cobertura (reduz ruído no contexto do agente)
+node_modules/
+dist/
+coverage/
+.vitest/
+*.tsbuildinfo
+pnpm-lock.yaml
+package-lock.json
+
+# Logs e arquivos de sistema
+*.log
+npm-debug.log*
+.DS_Store
